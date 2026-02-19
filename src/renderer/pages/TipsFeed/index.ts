@@ -1,0 +1,1 @@
+export { TipsFeed } from './TipsFeed';

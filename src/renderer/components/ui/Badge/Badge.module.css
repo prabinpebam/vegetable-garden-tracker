@@ -1,0 +1,58 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-xs);
+  border-radius: var(--radius-full);
+  font-family: var(--font-family-secondary);
+  font-weight: var(--font-weight-semibold);
+  white-space: nowrap;
+}
+
+.sm {
+  height: 20px;
+  padding: 0 var(--space-sm);
+  font-size: var(--font-size-caption);
+}
+
+.md {
+  height: 24px;
+  padding: var(--space-xs) var(--space-sm);
+  font-size: var(--font-size-body-sm);
+}
+
+.default {
+  background-color: var(--color-surface-hover);
+  color: var(--color-text-secondary);
+}
+
+.success {
+  background-color: rgba(76, 175, 80, 0.15);
+  color: var(--color-leaf-dark);
+}
+
+.warning {
+  background-color: rgba(255, 167, 38, 0.15);
+  color: var(--color-soil);
+}
+
+.danger {
+  background-color: rgba(239, 83, 80, 0.15);
+  color: var(--color-alert);
+}
+
+.info {
+  background-color: rgba(66, 165, 245, 0.15);
+  color: var(--color-water);
+}
+
+.harvest {
+  background-color: rgba(255, 213, 79, 0.2);
+  color: var(--color-soil);
+}
+
+.dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: currentColor;
+}

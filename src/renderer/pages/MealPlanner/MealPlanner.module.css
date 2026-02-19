@@ -1,0 +1,221 @@
+.mealPage {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2xl);
+  padding: var(--space-xl);
+  height: 100%;
+  overflow-y: auto;
+}
+
+.sectionTitle {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  font-family: var(--font-family-primary);
+  font-size: var(--font-size-h3);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text-primary);
+  margin: 0 0 var(--space-lg) 0;
+}
+
+.sectionTitle i {
+  color: var(--color-primary);
+}
+
+/* Week Grid */
+.weekGrid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: var(--space-sm);
+}
+
+.dayCard {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.dayName {
+  font-size: var(--font-size-body-sm);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text-primary);
+  margin: 0;
+  text-align: center;
+  padding-bottom: var(--space-xs);
+  border-bottom: 1px solid var(--color-border-subtle);
+}
+
+.mealSlots {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+
+.mealSlot {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+  padding: var(--space-xs);
+  border-radius: var(--radius-sm);
+  font-size: var(--font-size-caption);
+}
+
+.mealIcon {
+  color: var(--color-text-tertiary);
+  font-size: 10px;
+}
+
+.mealTypeLabel {
+  flex: 1;
+  color: var(--color-text-tertiary);
+  text-transform: capitalize;
+}
+
+/* Recipe Library */
+.recipeHeader {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+}
+
+.recipeGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: var(--space-lg);
+}
+
+.recipeCard {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.recipeCardHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.recipeName {
+  display: block;
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-text-primary);
+}
+
+.recipeTelugu {
+  display: block;
+  font-size: var(--font-size-body-sm);
+  color: var(--color-text-tertiary);
+}
+
+.recipeMeta {
+  display: flex;
+  gap: var(--space-md);
+  font-size: var(--font-size-body-sm);
+  color: var(--color-text-secondary);
+}
+
+.recipeMeta i {
+  color: var(--color-text-tertiary);
+}
+
+.recipeTags {
+  display: flex;
+  gap: var(--space-xs);
+  flex-wrap: wrap;
+}
+
+/* Recipe Detail */
+.recipeDetail {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
+.recipeDetailHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.recipeDetailName {
+  font-family: var(--font-family-primary);
+  font-size: var(--font-size-h2);
+  font-weight: var(--font-weight-bold);
+  margin: 0;
+}
+
+.recipeDetailMeta {
+  display: flex;
+  gap: var(--space-lg);
+  align-items: center;
+  font-size: var(--font-size-body);
+  color: var(--color-text-secondary);
+}
+
+.recipeColumns {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: var(--space-xl);
+}
+
+.ingredientsList h4,
+.instructionsList h4 {
+  font-size: var(--font-size-body-lg);
+  font-weight: var(--font-weight-semibold);
+  margin: 0 0 var(--space-md) 0;
+}
+
+.ingredientsList ul {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  font-size: var(--font-size-body);
+}
+
+.ingredientsList li {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  color: var(--color-text-secondary);
+}
+
+.gardenIngredient {
+  color: var(--color-leaf-dark) !important;
+  font-weight: var(--font-weight-medium);
+}
+
+.gardenIngredient i {
+  color: var(--color-leaf);
+}
+
+.instructionsList ol {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  font-size: var(--font-size-body);
+  color: var(--color-text-secondary);
+  padding-left: var(--space-xl);
+  list-style: decimal;
+}
+
+/* Empty state */
+.emptyState {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-md);
+  padding: var(--space-3xl);
+  color: var(--color-text-tertiary);
+  text-align: center;
+}
+
+.emptyState i {
+  font-size: 32px;
+  opacity: 0.4;
+}
+
+.emptySubtext {
+  font-size: var(--font-size-body-sm);
+}

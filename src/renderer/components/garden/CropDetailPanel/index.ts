@@ -1,0 +1,1 @@
+export { CropDetailPanel } from './CropDetailPanel';

@@ -1,0 +1,197 @@
+.dashboard {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xl);
+  padding: var(--space-xl);
+  overflow-y: auto;
+  height: 100%;
+}
+
+/* Stats Row */
+.statsRow {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-lg);
+}
+
+.statCard {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+}
+
+.statCard i {
+  font-size: 24px;
+  color: var(--color-primary);
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--color-surface);
+  border-radius: var(--radius-md);
+}
+
+.statInfo {
+  display: flex;
+  flex-direction: column;
+}
+
+.statValue {
+  font-family: var(--font-family-mono);
+  font-size: var(--font-size-h2);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text-primary);
+  line-height: 1;
+}
+
+.statLabel {
+  font-size: var(--font-size-body-sm);
+  color: var(--color-text-tertiary);
+}
+
+/* Main Grid */
+.mainGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-lg);
+}
+
+.sectionHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-lg);
+}
+
+.sectionTitle {
+  font-family: var(--font-family-primary);
+  font-size: var(--font-size-h3);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text-primary);
+  margin: 0;
+}
+
+/* Garden Overview */
+.gardenOverview {
+  display: flex;
+  flex-direction: column;
+}
+
+.plantingsList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.plantingItem {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+
+.plantingInfo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.plantingName {
+  font-size: var(--font-size-body);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text-primary);
+}
+
+/* Weather */
+.weatherContent {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
+.weatherMain {
+  display: flex;
+  align-items: center;
+  gap: var(--space-lg);
+}
+
+.weatherIcon {
+  font-size: 48px;
+  color: var(--color-sun);
+}
+
+.weatherTemp {
+  display: block;
+  font-family: var(--font-family-mono);
+  font-size: var(--font-size-display);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text-primary);
+  line-height: 1;
+}
+
+.weatherCondition {
+  font-size: var(--font-size-body);
+  color: var(--color-text-secondary);
+  text-transform: capitalize;
+}
+
+.weatherDetails {
+  display: flex;
+  gap: var(--space-xl);
+}
+
+.weatherDetail {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  font-size: var(--font-size-body-sm);
+  color: var(--color-text-secondary);
+}
+
+.weatherDetail i {
+  color: var(--color-text-tertiary);
+}
+
+/* Notifications */
+.notificationsList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  margin-top: var(--space-md);
+}
+
+.notificationItem {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+}
+
+.notificationMessage {
+  font-size: var(--font-size-body-sm);
+  color: var(--color-text-secondary);
+  flex: 1;
+}
+
+/* Quick Actions */
+.quickActions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-sm);
+  margin-top: var(--space-md);
+}
+
+/* Empty state */
+.emptyState {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-md);
+  padding: var(--space-2xl);
+  color: var(--color-text-tertiary);
+  text-align: center;
+}
+
+.emptyState i {
+  font-size: 32px;
+  opacity: 0.4;
+}

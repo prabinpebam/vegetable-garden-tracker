@@ -1,0 +1,126 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+  position: relative;
+}
+
+.label {
+  font-size: var(--font-size-body-sm);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-text-secondary);
+}
+
+.trigger {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-sm);
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background-color: var(--color-surface-elevated);
+  cursor: pointer;
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.trigger:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(191, 91, 33, 0.15);
+}
+
+.open {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(191, 91, 33, 0.15);
+}
+
+.sm {
+  height: 32px;
+  padding: 0 var(--space-sm);
+  font-size: var(--font-size-body-sm);
+}
+
+.md {
+  height: 40px;
+  padding: 0 var(--space-md);
+  font-size: var(--font-size-body);
+}
+
+.lg {
+  height: 48px;
+  padding: 0 var(--space-lg);
+  font-size: var(--font-size-body-lg);
+}
+
+.value {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  color: var(--color-text-primary);
+}
+
+.placeholder {
+  color: var(--color-text-tertiary);
+}
+
+.chevron {
+  font-size: 0.75em;
+  color: var(--color-text-tertiary);
+  transition: transform var(--transition-fast);
+}
+
+.chevronOpen {
+  transform: rotate(180deg);
+}
+
+.dropdown {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  margin-top: var(--space-xs);
+  background-color: var(--color-surface-elevated);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-lg);
+  z-index: var(--z-dropdown);
+  max-height: 256px;
+  overflow-y: auto;
+  list-style: none;
+  padding: var(--space-xs);
+}
+
+.option {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  padding: var(--space-sm) var(--space-md);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: background-color var(--transition-fast);
+  font-size: var(--font-size-body);
+  color: var(--color-text-primary);
+}
+
+.option:hover {
+  background-color: var(--color-surface-hover);
+}
+
+.optionSelected {
+  background-color: var(--color-surface-active);
+  font-weight: var(--font-weight-semibold);
+}
+
+.error {
+  border-color: var(--color-danger);
+}
+
+.disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.errorText {
+  font-size: var(--font-size-body-sm);
+  color: var(--color-danger);
+}

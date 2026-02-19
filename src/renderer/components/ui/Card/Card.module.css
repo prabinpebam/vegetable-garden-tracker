@@ -1,0 +1,72 @@
+.card {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  transition: box-shadow var(--transition-normal), border-color var(--transition-normal);
+}
+
+/* Variants */
+.default {
+  background-color: var(--color-surface);
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--color-border-subtle);
+}
+
+.elevated {
+  background-color: var(--color-surface-elevated);
+  box-shadow: var(--shadow-md);
+  border: none;
+}
+
+.interactive {
+  background-color: var(--color-surface);
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--color-border-subtle);
+  cursor: pointer;
+}
+
+.interactive:hover {
+  border-color: var(--color-border);
+}
+
+/* Padding */
+.padding-none {
+  padding: 0;
+}
+
+.padding-sm {
+  padding: var(--space-md);
+}
+
+.padding-md {
+  padding: var(--space-lg);
+}
+
+.padding-lg {
+  padding: var(--space-xl);
+}
+
+/* Zone variants */
+.zone-a {
+  background-color: var(--zone-a-bg);
+  border-color: var(--zone-a-border);
+}
+
+.zone-b {
+  background-color: var(--zone-b-bg);
+  border-color: var(--zone-b-border);
+}
+
+.zone-c {
+  background-color: var(--zone-c-bg);
+  border-color: var(--zone-c-border);
+}
+
+.zone-d {
+  background-color: var(--zone-d-bg);
+  border-color: var(--zone-d-border);
+}
+
+.zone-e {
+  background-color: var(--zone-e-bg);
+  border-color: var(--zone-e-border);
+}

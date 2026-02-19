@@ -1,0 +1,90 @@
+.cctvPage {
+  display: flex;
+  gap: var(--space-xl);
+  padding: var(--space-xl);
+  height: 100%;
+  overflow-y: auto;
+}
+
+.mainFeed {
+  flex: 1;
+}
+
+.feedContainer {
+  display: flex;
+  flex-direction: column;
+}
+
+.canvas {
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+  background-color: #1a3a1a;
+}
+
+.feedControls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-md) var(--space-lg);
+  background-color: var(--color-surface);
+  border-radius: 0 0 var(--radius-lg) var(--radius-lg);
+}
+
+.controlButtons {
+  display: flex;
+  gap: var(--space-sm);
+}
+
+.sideInfo {
+  width: 280px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+  flex-shrink: 0;
+}
+
+.sectionTitle {
+  font-family: var(--font-family-primary);
+  font-size: var(--font-size-body-lg);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text-primary);
+  margin: 0 0 var(--space-md) 0;
+}
+
+.infoGrid {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: var(--space-sm) var(--space-md);
+  font-size: var(--font-size-body-sm);
+  align-items: center;
+}
+
+.infoLabel {
+  color: var(--color-text-tertiary);
+}
+
+.detectionsList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.detectionItem {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  font-size: var(--font-size-body-sm);
+  color: var(--color-text-secondary);
+}
+
+.detectionItem i {
+  color: var(--color-success);
+  font-size: 8px;
+}
+
+.noteText {
+  font-size: var(--font-size-body-sm);
+  color: var(--color-text-tertiary);
+  line-height: var(--line-height-relaxed);
+}

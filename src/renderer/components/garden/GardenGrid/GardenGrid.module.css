@@ -1,0 +1,65 @@
+.gridContainer {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
+.zoneLabels {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+}
+
+.zoneLabel {
+  font-size: var(--font-size-body-sm);
+  font-weight: var(--font-weight-semibold);
+  padding: var(--space-xs) var(--space-sm);
+  border-radius: var(--radius-sm);
+  border: 1px solid;
+}
+
+.zoneA {
+  background-color: var(--zone-a-bg);
+  border-color: var(--zone-a-border);
+  color: var(--color-leaf-dark);
+}
+
+.zoneB {
+  background-color: var(--zone-b-bg);
+  border-color: var(--zone-b-border);
+  color: var(--color-terracotta);
+}
+
+.zoneC {
+  background-color: var(--zone-c-bg);
+  border-color: var(--zone-c-border);
+  color: var(--color-moss);
+}
+
+.zoneD {
+  background-color: var(--zone-d-bg);
+  border-color: var(--zone-d-border);
+  color: var(--color-soil);
+}
+
+.zoneE {
+  background-color: var(--zone-e-bg);
+  border-color: var(--zone-e-border);
+  color: #C2185B;
+}
+
+.grid {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: var(--space-lg);
+  background-color: var(--color-surface);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-border-subtle);
+  overflow: auto;
+}
+
+.row {
+  display: flex;
+  gap: 2px;
+}

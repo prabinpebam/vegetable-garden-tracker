@@ -34,8 +34,10 @@ App to track my personal vegetable garden for my own family consumption
     - Explicitly call out implementation principles in the plan.
 9. Critique the implementation plan and improve it with recommendation.
 10. Implement the app strictly as per the plan.
+11. Create a proper readme file.
 
 ## Tech requirements and principles
+- track using git, set up git ignore properly.
 - Need electron app
 - Use strict TDD with both vitest and e2e playwringt behavioral test
     - for e2e no mocking of DOM and no mock test.

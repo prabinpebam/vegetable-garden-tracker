@@ -1,0 +1,185 @@
+.weatherPage {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xl);
+  padding: var(--space-xl);
+  height: 100%;
+  overflow-y: auto;
+}
+
+/* Current Weather */
+.currentWeather {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xl);
+}
+
+.currentMain {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xl);
+}
+
+.bigIcon {
+  font-size: 64px;
+  color: var(--color-sun);
+}
+
+.currentInfo {
+  display: flex;
+  flex-direction: column;
+}
+
+.tempBig {
+  font-family: var(--font-family-mono);
+  font-size: var(--font-size-display);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text-primary);
+  line-height: 1;
+}
+
+.condition {
+  font-size: var(--font-size-h3);
+  color: var(--color-text-secondary);
+  text-transform: capitalize;
+}
+
+.description {
+  font-size: var(--font-size-body-sm);
+  color: var(--color-text-tertiary);
+}
+
+.detailsGrid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: var(--space-lg);
+}
+
+.detailItem {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.detailItem i {
+  font-size: 20px;
+  color: var(--color-text-tertiary);
+  width: 24px;
+  text-align: center;
+}
+
+.detailValue {
+  display: block;
+  font-family: var(--font-family-mono);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-text-primary);
+  font-size: var(--font-size-body-lg);
+}
+
+.detailLabel {
+  display: block;
+  font-size: var(--font-size-caption);
+  color: var(--color-text-tertiary);
+}
+
+/* Charts */
+.chartsRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-lg);
+}
+
+.chartTitle {
+  font-family: var(--font-family-primary);
+  font-size: var(--font-size-body-lg);
+  font-weight: var(--font-weight-bold);
+  margin: 0 0 var(--space-lg) 0;
+}
+
+.emptyChart {
+  height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-text-tertiary);
+}
+
+/* Forecast */
+.sectionTitle {
+  font-family: var(--font-family-primary);
+  font-size: var(--font-size-h3);
+  font-weight: var(--font-weight-bold);
+  margin: 0 0 var(--space-lg) 0;
+}
+
+.forecastGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: var(--space-md);
+}
+
+.forecastCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-xs);
+  text-align: center;
+}
+
+.forecastDate {
+  font-size: var(--font-size-body-sm);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-text-primary);
+}
+
+.forecastIcon {
+  font-size: 24px;
+  color: var(--color-sun);
+}
+
+.forecastTemp {
+  font-family: var(--font-family-mono);
+  font-size: var(--font-size-body);
+  font-weight: var(--font-weight-semibold);
+}
+
+.forecastCondition {
+  font-size: var(--font-size-caption);
+  color: var(--color-text-tertiary);
+  text-transform: capitalize;
+}
+
+/* Advice */
+.adviceList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.adviceItem {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  font-size: var(--font-size-body);
+  color: var(--color-text-secondary);
+}
+
+/* Empty state */
+.emptyState {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-md);
+  padding: var(--space-3xl);
+  text-align: center;
+  color: var(--color-text-tertiary);
+}
+
+.emptyState i {
+  font-size: 48px;
+  opacity: 0.3;
+}
+
+.emptySubtext {
+  font-size: var(--font-size-body-sm);
+}

@@ -1,0 +1,136 @@
+.feedPage {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xl);
+  padding: var(--space-xl);
+  height: 100%;
+  overflow-y: auto;
+}
+
+.filterBar {
+  display: flex;
+  gap: var(--space-lg);
+  align-items: flex-end;
+}
+
+.searchBox {
+  flex: 1;
+  max-width: 400px;
+}
+
+.typeFilters {
+  display: flex;
+  gap: var(--space-xs);
+}
+
+/* Feed Grid */
+.feedGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  gap: var(--space-lg);
+}
+
+.feedCard {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.feedCardHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.bookmarkBtn {
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-sm);
+  color: var(--color-text-tertiary);
+  cursor: pointer;
+  transition: color var(--transition-fast);
+}
+
+.bookmarkBtn:hover {
+  color: var(--color-sun);
+}
+
+.bookmarked {
+  color: var(--color-sun) !important;
+}
+
+.feedTitle {
+  font-family: var(--font-family-primary);
+  font-size: var(--font-size-body-lg);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text-primary);
+  margin: 0;
+  line-height: var(--line-height-snug);
+}
+
+.feedDescription {
+  font-size: var(--font-size-body-sm);
+  color: var(--color-text-secondary);
+  line-height: var(--line-height-relaxed);
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.feedMeta {
+  display: flex;
+  gap: var(--space-md);
+  font-size: var(--font-size-caption);
+  color: var(--color-text-tertiary);
+}
+
+.feedMeta i {
+  margin-right: 2px;
+}
+
+.feedSource {
+  font-weight: var(--font-weight-medium);
+}
+
+.feedTags {
+  display: flex;
+  gap: var(--space-xs);
+  flex-wrap: wrap;
+}
+
+.relevantCrops {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+  flex-wrap: wrap;
+}
+
+.relevantLabel {
+  font-size: var(--font-size-caption);
+  color: var(--color-text-tertiary);
+}
+
+/* Empty state */
+.emptyState {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-md);
+  padding: var(--space-3xl);
+  color: var(--color-text-tertiary);
+  text-align: center;
+}
+
+.emptyState i {
+  font-size: 32px;
+  opacity: 0.4;
+}
+
+.emptySubtext {
+  font-size: var(--font-size-body-sm);
+}

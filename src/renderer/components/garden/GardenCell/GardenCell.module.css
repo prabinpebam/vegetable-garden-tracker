@@ -1,0 +1,93 @@
+.cell {
+  width: var(--garden-grid-cell-size);
+  height: var(--garden-grid-cell-size);
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  cursor: pointer;
+  border: 2px solid transparent;
+  transition: border-color var(--transition-fast), background-color var(--transition-fast);
+  overflow: hidden;
+}
+
+.pathCell {
+  width: var(--garden-grid-cell-size);
+  height: var(--garden-grid-cell-size);
+  background-color: var(--zone-path-bg);
+  border-radius: var(--radius-sm);
+  border: 1px dashed var(--zone-path-border);
+}
+
+/* Zone backgrounds */
+.zone-a { background-color: var(--zone-a-bg); }
+.zone-b { background-color: var(--zone-b-bg); }
+.zone-c { background-color: var(--zone-c-bg); }
+.zone-d { background-color: var(--zone-d-bg); }
+.zone-e { background-color: var(--zone-e-bg); }
+
+/* Empty state */
+.empty {
+  border-style: dashed;
+  opacity: 0.7;
+}
+
+.empty.zone-a { border-color: var(--zone-a-border); }
+.empty.zone-b { border-color: var(--zone-b-border); }
+.empty.zone-c { border-color: var(--zone-c-border); }
+.empty.zone-d { border-color: var(--zone-d-border); }
+.empty.zone-e { border-color: var(--zone-e-border); }
+
+.emptyIcon {
+  color: var(--color-text-tertiary);
+  font-size: 12px;
+}
+
+/* Growth stages */
+.planted { border-color: var(--color-leaf); }
+.sprouting { border-color: var(--color-leaf); }
+.growing { border-color: var(--color-leaf-dark); }
+.flowering { border-color: var(--color-sun); }
+.fruiting { border-color: var(--color-terracotta); }
+.harvest_ready { border-color: var(--color-harvest); background-color: rgba(255, 213, 79, 0.2); }
+.harvested { border-color: var(--color-border); opacity: 0.6; }
+.removed { border-color: var(--color-border); opacity: 0.4; }
+
+/* Selected state */
+.selected {
+  border-color: var(--color-primary) !important;
+  box-shadow: 0 0 0 3px rgba(191, 91, 33, 0.2);
+}
+
+.icon {
+  font-size: 16px;
+  color: var(--color-leaf-dark);
+}
+
+.harvest_ready .icon {
+  color: var(--color-sun);
+}
+
+.cropName {
+  position: absolute;
+  bottom: 2px;
+  font-size: 8px;
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text-secondary);
+}
+
+.progressOverlay {
+  position: absolute;
+  top: 2px;
+  right: 2px;
+}
+
+.pulseAnimation {
+  animation: pulse 2s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(255, 213, 79, 0.4); }
+  50% { box-shadow: 0 0 0 6px rgba(255, 213, 79, 0); }
+}
