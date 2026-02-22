@@ -1,9 +1,16 @@
 .app {
   display: flex;
+  flex-direction: column;
   height: 100vh;
   width: 100vw;
   overflow: hidden;
   background-color: var(--color-background);
+}
+
+.appBody {
+  flex: 1;
+  display: flex;
+  overflow: hidden;
 }
 
 .mainArea {

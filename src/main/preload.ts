@@ -33,11 +33,19 @@ const electronAPI = {
       'app:setTheme',
       'app:isFirstLaunch',
       'app:completeOnboarding',
+      'window:minimize',
+      'window:maximize',
+      'window:close',
+      'window:isMaximized',
     ];
     if (validChannels.includes(channel)) {
       return ipcRenderer.invoke(channel, ...args);
     }
     return Promise.reject(new Error(`Invalid IPC channel: ${channel}`));
+  },
+  onMaximizeChange: (callback: (isMaximized: boolean) => void) => {
+    ipcRenderer.on('window:maximized', () => callback(true));
+    ipcRenderer.on('window:unmaximized', () => callback(false));
   },
 };
 

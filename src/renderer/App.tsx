@@ -1,6 +1,6 @@
 import React, { useEffect } from 'react';
 import { HashRouter, Routes, Route } from 'react-router-dom';
-import { Sidebar, Header } from './components/layout';
+import { Sidebar, Header, TitleBar } from './components/layout';
 import { ToastContainer } from './components/ui';
 import { Dashboard } from './pages/Dashboard';
 import { GardenMap } from './pages/GardenMap';
@@ -26,21 +26,24 @@ const App: React.FC = () => {
   return (
     <HashRouter>
       <div className={styles.app}>
-        <Sidebar />
-        <div className={styles.mainArea}>
-          <Header />
-          <main className={styles.content}>
-            <Routes>
-              <Route path="/" element={<Dashboard />} />
-              <Route path="/garden" element={<GardenMap />} />
-              <Route path="/cctv" element={<CCTVMonitor />} />
-              <Route path="/planner" element={<CropPlanner />} />
-              <Route path="/weather" element={<Weather />} />
-              <Route path="/meals" element={<MealPlanner />} />
-              <Route path="/feed" element={<TipsFeed />} />
-              <Route path="/settings" element={<Settings />} />
-            </Routes>
-          </main>
+        <TitleBar />
+        <div className={styles.appBody}>
+          <Sidebar />
+          <div className={styles.mainArea}>
+            <Header />
+            <main className={styles.content}>
+              <Routes>
+                <Route path="/" element={<Dashboard />} />
+                <Route path="/garden" element={<GardenMap />} />
+                <Route path="/cctv" element={<CCTVMonitor />} />
+                <Route path="/planner" element={<CropPlanner />} />
+                <Route path="/weather" element={<Weather />} />
+                <Route path="/meals" element={<MealPlanner />} />
+                <Route path="/feed" element={<TipsFeed />} />
+                <Route path="/settings" element={<Settings />} />
+              </Routes>
+            </main>
+          </div>
         </div>
         <ToastContainer />
       </div>
